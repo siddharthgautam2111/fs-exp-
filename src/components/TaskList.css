@@ -1,0 +1,43 @@
+.task-list-container {
+  width: 100%;
+}
+
+.empty-message {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 1.1em;
+  padding: 40px 20px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.task-list li {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
